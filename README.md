@@ -1,22 +1,18 @@
-# Hi there, I'm ANJALI KHANDPAL.  👋
+# Hi there, I'm Anjali Khandpal! 👋
 
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/parthwattamwar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/14nfUjpYg0WxPeQwu96eaMFx2lcHNpzzX/view?usp=sharing)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parthuwattamwar03@gmail.com)
+I'm a **3rd Year Computer Engineering student at SVKM's NMIMS, STME Hyderabad**, interested in software development, artificial intelligence, and building technology that solves real-world problems.
 
-</div>
+I enjoy exploring new technologies, experimenting with ideas, and developing projects that combine creativity with practical problem-solving.
 
 ## 🚀 About Me
 
-I'm a **Computer Science graduate** from MIT Academy of Engineering (CGPA: 9.01) and currently working as an **Associate Software Engineer at Contentstack**. I'm passionate about building scalable, high-performance applications and solving real-world problems through clean, efficient code.
-
-- 🔭 Currently working on distributed systems and microservices architecture
-- 🌱 Exploring cloud-native technologies, system design, and AI/ML applications
-- 💼 Built production-ready applications serving **100+ active users**
-- ⚡ Improved platform efficiency by **30%** through optimization strategies
-- 🎯 Open to collaborating on impactful open-source projects
+- 🎓 Currently pursuing B.Tech in Computer Engineering at NMIMS Hyderabad.
+- 💻 Interested in Software Development, AI/ML, and Backend Engineering.
+- 🔭 Working on projects involving AI-powered applications, intelligent systems, and software development.
+- 🌱 Continuously learning about system design, data structures, algorithms, and emerging technologies.
+- 🔬 Have worked on academic research and technical projects involving AI and image processing.
+- 🤝 Interested in collaborating on innovative projects and exploring open-source development.
+- 📸 Outside technology, I'm passionate about photography, literature, music, writing, and creative pursuits.
 
 ## 🛠️ Tech Stack
 
@@ -27,6 +23,9 @@ I'm a **Computer Science graduate** from MIT Academy of Engineering (CGPA: 9.01)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+
+### Web Development
 
 ### Frontend
 
@@ -46,91 +45,97 @@ I'm a **Computer Science graduate** from MIT Academy of Engineering (CGPA: 9.01)
 ### Databases
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-### DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-### AI/ML
+### AI / ML & Data Processing
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-## 💼 Professional Experience
 
-**Associate Software Engineer** @ [Contentstack](https://www.contentstack.com/) _(Aug 2025 - Present)_
+## 💻 Featured Projects
 
-- Engineering scalable web applications using React.js, Node.js, TypeScript, and MongoDB
-- Optimized backend API response times by **30%** through query optimization and caching strategies
-- Implemented microservices architecture reducing system latency
+### 🧠 Recall – Offline AI Knowledge Assistant
 
-**AI/ML Trainee** @ Bezt Labs _(Jun 2024 - Dec 2024)_
+An offline AI-powered study assistant that leverages Retrieval-Augmented Generation (RAG), semantic search, and on-device language models to generate document-based answers, summaries, flashcards, and practice quizzes.
 
-- Developed production-ready AI Voice Dubber application achieving **100+ active users**
-- Built end-to-end ML pipeline reducing manual effort by **80%**
-- Optimized model inference time by **25%** through quantization techniques
+**Tech Stack:** Kotlin, Jetpack Compose, Room, RAG, Qwen2.5, llama.cpp, MediaPipe, Vector Embeddings, ML Kit
 
-## 🏆 Highlights
 
-- 🎓 **CGPA: 9.01/10.0** - MIT Academy of Engineering
-- 🚀 Built applications impacting **50+ users** with real-world solutions
-- 📊 Improved application performance by **25%** through code optimization
-- 📜 Certified in **AWS ML Foundations**, **Cisco CCNA**, and **Postman API Expert**
-- 👨‍🏫 Mentored **200+ students** in competitive programming and technical workshops
-- 🔬 Published research on AI-driven content generation
+### 🔍 Lens – Intelligent Photo Search
 
-## 📊 GitHub Stats
+A privacy-focused Android application that uses multimodal embeddings and natural language queries to retrieve photographs, identify similar images, detect duplicates, and automatically organise collections.
 
-<div align="center">
-  
-![Parth's GitHub Stats](https://github-readme-stats.vercel.app/api?username=parthwattamwar&show_icons=true&theme=radical&hide_border=true&count_private=true)
+**Tech Stack:** Kotlin, Jetpack Compose, CLIP, ONNX Runtime, Computer Vision, Multimodal Embeddings, Cosine Similarity, ML Kit
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parthwattamwar&layout=compact&theme=radical&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=parthwattamwar&theme=radical&hide_border=true)
+### 🛡️ Sentinel – Intelligent Scam Detection Assistant
 
-</div>
+An explainable scam detection application that analyses suspicious messages, URLs, and screenshots using NLP and rule-based techniques to identify potential threats and provide risk assessments.
 
-## 🎯 Featured Projects
+**Tech Stack:** Kotlin, Jetpack Compose, NLP, ML Kit OCR, Rule-Based AI, Room, Cybersecurity
 
-### 🔄 Distributed Task Scheduler
 
-Built a fault-tolerant distributed task scheduling system with Redis-backed job queue, processing **10,000+ tasks daily** with **99.9% reliability**. Implemented horizontal scaling with Docker achieving **3x throughput improvement**.
+### 📄 Scribe – Intelligent Document Scanner
 
-**Tech Stack:** Node.js, Redis, Docker, PostgreSQL, WebSockets
+An Android document digitisation application that enables automatic document cropping, image enhancement, searchable text extraction, multipage scanning, and PDF management.
 
-### 💻 Real-Time Collaboration Platform
+**Tech Stack:** Kotlin, Jetpack Compose, Google ML Kit, OCR, Image Processing, Room, PDF Processing
 
-Developed collaborative code editor with live cursor tracking supporting **50+ simultaneous users** per session. Deployed on AWS with auto-scaling, handling **500+ daily active users** with sub-100ms latency.
 
-**Tech Stack:** React.js, Next.js, Socket.io, MongoDB, AWS
+### 🪐 Orbit – Personal Productivity Assistant
 
-### 📈 E-Commerce Analytics Dashboard
+A productivity-focused Android application featuring recurring task management, daily checklists, custom reminders, home screen widgets, and an integrated Pomodoro timer.
 
-Created analytics dashboard processing **100,000+ transaction records** with complex aggregation pipelines. Optimized database queries reducing load times by **40%**.
+**Tech Stack:** Kotlin, Jetpack Compose, Android Studio, Local Storage, Notifications, Android Widgets
 
-**Tech Stack:** React.js, Express.js, MongoDB, Chart.js, Nginx
 
-## 📫 Let's Connect!
+### 🍽️ SmartPlate – AI-Based Food Calorie Estimator
 
-I'm always interested in collaborating on innovative projects or discussing technology. Feel free to reach out!
+An AI-powered food calorie estimation application that uses image processing and deep learning to identify food items and estimate their nutritional information.
 
-- 💼 [LinkedIn](https://linkedin.com/in/parthwattamwar)
-- 📧 [Email](mailto:parthuwattamwar03@gmail.com)
-- 📁 [Portfolio](https://drive.google.com/file/d/1p3SMAUT8AJ-3ImvzpJVU-q1zRARaoJEG/view?usp=sharing)
+**Tech Stack:** Python, MobileNetV3-Small, Image Processing, Deep Learning, JSON
 
----
 
-<div align="center">
-  
-⭐️ From [parthwattamwar](https://github.com/parthwattamwar) | 💻 Building impactful solutions, one commit at a time
+### 🤖 AI-SDLC Multi-Agent System
 
-![Visitor Count](https://profile-counter.glitch.me/parthwattamwar/count.svg)
+An exploration of a multi-agent AI architecture designed to coordinate different stages of the Software Development Life Cycle through specialised agents.
 
-</div>
+**Tech Stack:** Python, Generative AI, LLMs, OpenRouter, Gemini, Multi-Agent Systems
+
+
+### 📄 AI-Based Document Understanding and Information Extraction System
+
+A document processing application that uses OCR and rule-based techniques to extract relevant information from documents.
+
+**Tech Stack:** Python, FastAPI, Tesseract OCR, OpenCV, Rule-Based AI
+
+
+### 🏠 Hostel Buddy – Smart Hostel Management System
+
+An Android application designed to simplify hostel-related management through digital authentication, cloud-based data storage, and QR code integration.
+
+**Tech Stack:** Java, Android Studio, Firebase Authentication, Cloud Firestore, QR Code Integration
+
+
+### ⚖️ Legal Document Analyzer – R&A Counsel
+
+A web-based legal document analysis project built using JavaScript and a backend architecture with database integration.
+
+**Tech Stack:** JavaScript, Node.js, Express.js, Mongoose, MongoDB
+## 📚 Academic Interests
+
+- Data Structures and Algorithms
+- Database Management Systems
+- Software Engineering
+- Artificial Intelligence and Machine Learning
+- Computer Vision and Image Processing
+- Cybersecurity
+- Backend Development and System Design
+
+
+
+
+
+
+

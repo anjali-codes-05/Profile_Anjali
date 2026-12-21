@@ -30,8 +30,6 @@ I enjoy exploring new technologies, experimenting with ideas, and developing pro
 ### Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
@@ -39,7 +37,6 @@ I enjoy exploring new technologies, experimenting with ideas, and developing pro
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 ### Databases
@@ -123,6 +120,8 @@ An Android application designed to simplify hostel-related management through di
 A web-based legal document analysis project built using JavaScript and a backend architecture with database integration.
 
 **Tech Stack:** JavaScript, Node.js, Express.js, Mongoose, MongoDB
+
+
 ## 📚 Academic Interests
 
 - Data Structures and Algorithms
